@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TailWind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles/style.css">
+    <title>DevBoard</title>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-bg: #F4F7FF;
+      }
+    </style>
+</head>
+
+<body class="bg-bg py-4">
+    <header>
+        <nav class="flex justify-between bg-white px-6 py-4 rounded-xl shadow-sm">
+            <div class="flex items-center gap-2">
+                <img src="assets/logo.png" alt="">
+                <h1 class="text-3xl">Dev<span class="font-bold">Board</span>
+                </h1>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2 ">
+                    <img src="assets/checkbox.png" alt="">
+                    <h3 class="text-3xl font-bold">23</h3>
+                </div>
+                <div><img src="assets/theme-btn.png" alt=""></div>
+            </div>
+        </nav>
+    </header>
+    <!-- main section -->
+    <main>
+        <section class="grid grid-cols-4 grid-rows-3 mt-5 ">
+            <!-- right container -->
+            <div class="col-span-3  mr-5 p-6 rounded-xl bg-white shadow-sm ">
+                <!-- upper side of horizontal scroll -->
+                <div class="grid grid-cols-4 gap-6">
+                    <div class=" p-8 flex items-center gap-4 bg-bg">
+                        <img src="assets/checkbox.png" alt="">
+                        <div>
+                            <h4 class="text-gray-600 font-bold  ">Task Assigned</h4>
+                            <h3 class="font-bold">05</h3>
+                        </div>
+                    </div>
+                    <div class="col-span-2 p-8 flex items-center gap-4 bg-bg">
+                        <img src="assets/checkbox.png" alt="">
+                        <div>
+                            <h4 class="text-gray-600 font-bold  ">Task Assigned</h4>
+                            <h3 class="font-bold">05</h3>
+                        </div>
+                    </div>
+                    <div class="p-8 flex items-center gap-4 bg-bg">
+                        <img src="assets/checkbox.png" alt="">
+                        <div>
+                            <h4 class="text-gray-600 font-bold  ">Task Assigned</h4>
+                            <h3 class="font-bold">05</h3>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- lower side of horizontal scroll -->
+                <div class=" mt-6 grid grid-cols-3 gap-4">
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+                    <!-- card-01 -->
+                    <div class="p-6 bg-bg">
+                        <div class="space-y-2">
+                            <p class="bg-white p-1 text-gray-500">ShopEase</p>
+                            <h2 class="text-xl font-bold">Fix Mobile Button Issue</h2>
+                            <p class="bg-white p-4">Debug using Chrome DevTools,check for overlape..</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-gray-400">Deadline</p>
+                                <h4 class="font-medium">27 November, 2025</h4>
+                            </div>
+                            <button class="text-white bg-blue-600 px-4 py-2 rounded-xl">Completed</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- left container -->
+            <div class="bg-white shadow-sm p-6 rounded-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptatibus, ad.</div>
+        </section>
+    </main>
+</body>
+
+</html>
